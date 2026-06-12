@@ -7,6 +7,7 @@ const emit = defineEmits<{
   (e: 'addToCart', item: any): void
 }>()
 
+const baseURL = import.meta.env.BASE_URL;
 const bestSellers = ref([
   {
     id: 'xxl-chicken',
@@ -123,7 +124,7 @@ const handleAddToCart = (product: any) => {
             <!-- Product frame -->
             <div class="relative w-full max-w-md sm:max-w-lg aspect-square float-anim z-10">
               <img 
-                src="/images/Shihlin_Logo.jpg" 
+                :src='baseURL + "/images/Shihlin_Logo.jpg"' 
                 alt="XXL Crispy Chicken Shihlin" 
                 class="w-full h-full object-contain drop-shadow-[0_20px_50px_rgba(211,47,47,0.4)]"
               />
@@ -200,7 +201,7 @@ const handleAddToCart = (product: any) => {
               </span>
 
               <img 
-                :src="product.image" 
+                :src="baseURL + product.image" 
                 :alt="product.name" 
                 class="w-full h-full object-contain transform group-hover:scale-105 transition-transform duration-300 drop-shadow-md"
               />

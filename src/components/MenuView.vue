@@ -6,6 +6,7 @@ const emit = defineEmits<{
   (e: 'addToCart', item: any): void
 }>()
 
+const baseURL = import.meta.env.BASE_URL;
 const searchQuery = ref('')
 const selectedCategory = ref('semua')
 
@@ -217,7 +218,7 @@ const handleAddToCart = (product: any) => {
             </span>
 
             <img 
-              :src="item.image" 
+              :src="baseURL + item.image" 
               :alt="item.name" 
               class="w-full h-full object-contain transform group-hover:scale-103 transition-transform duration-300 drop-shadow-sm"
             />

@@ -12,6 +12,7 @@ export default defineConfig({
     vueDevTools(),
     tailwindcss(),
   ],
+  base: '/rizka_ti2b_tb2/',
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url))

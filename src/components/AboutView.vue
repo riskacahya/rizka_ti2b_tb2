@@ -2,6 +2,7 @@
 import { ref } from 'vue'
 import { ShieldCheck, Flame, ChefHat, Heart, Award, Users } from '@lucide/vue'
 
+const baseURL = import.meta.env.BASE_URL;
 const values = ref([
   {
     icon: ShieldCheck,
@@ -60,7 +61,7 @@ const milestones = ref([
           <div class="absolute inset-0 bg-shihlin-gold/20 rounded-3xl blur-3xl -z-10"></div>
           <div class="relative w-full max-w-sm aspect-3/4 rounded-3xl border border-shihlin-red/10 overflow-hidden shadow-xl bg-shihlin-cream">
             <img 
-              src="/images/Shihlin_Logo.jpg" 
+              :src='baseURL + "/images/Shihlin_Logo.jpg"' 
               alt="Crispy Chicken" 
               class="w-full h-full object-contain p-6 scale-90"
             />
